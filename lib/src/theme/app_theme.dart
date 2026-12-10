@@ -6,11 +6,13 @@ abstract class AppTheme {
 
   static ThemeData get light => ThemeData(
     useMaterial3: true,
+    fontFamily: AppFonts.primary,
+    extensions: <ThemeExtension<dynamic>>[AppTextTheme.lightTextTheme],
     sliderTheme: const SliderThemeData(overlappingShapeStrokeColor: AppColors.black, overlayColor: AppColors.white, thumbColor: AppColors.tosca, activeTrackColor: AppColors.tosca),
     visualDensity: VisualDensity.adaptivePlatformDensity,
     primaryColor: AppColors.tosca,
     appBarTheme: const AppBarTheme(
-      titleTextStyle: TextStyle(fontSize: 18, fontWeight: FontWeight.w600, fontFamily: 'Roboto'),
+      titleTextStyle: TextStyle(fontSize: 18, fontWeight: FontWeight.w600),
       surfaceTintColor: AppColors.white,
     ),
     buttonTheme: ButtonThemeData(
