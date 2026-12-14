@@ -161,6 +161,7 @@ abstract class AppIcons {
   static const String iconMeetingMy = 'assets/icons/svg/icon-meeting-my.svg';
   static const String iconMember = 'assets/icons/svg/icon-member.svg';
   static const String iconMenuIdt = 'assets/icons/svg/icon-menu-idt.svg';
+  static const String iconMenuOther = 'assets/icons/svg/icon-menu-other.svg';
   static const String iconMinusCircle = 'assets/icons/svg/icon-minus-circle.svg';
   static const String iconMinus = 'assets/icons/svg/icon-minus.svg';
   static const String iconMkpCar = 'assets/icons/svg/icon-mkp-car.svg';

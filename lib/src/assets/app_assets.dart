@@ -168,6 +168,7 @@ abstract class AppAssets {
   static const iconMeetingMy = '$_basePath/${AppIcons.iconMeetingMy}';
   static const iconMember = '$_basePath/${AppIcons.iconMember}';
   static const iconMenuIdt = '$_basePath/${AppIcons.iconMenuIdt}';
+  static const iconMenuOther = '$_basePath/${AppIcons.iconMenuOther}';
   static const iconMinusCircle = '$_basePath/${AppIcons.iconMinusCircle}';
   static const iconMinus = '$_basePath/${AppIcons.iconMinus}';
   static const iconMkpCar = '$_basePath/${AppIcons.iconMkpCar}';
@@ -804,4 +805,5 @@ abstract class AppAssets {
 
   // --- AppSounds Mapping ---
   static const soundChargingCompletion = '$_basePath/${AppSounds.chargingCompletion}';
+
 }
